@@ -456,6 +456,7 @@ Domain-specific guidance and edge cases.
 - [Creating Custom Skills](https://support.claude.com/en/articles/12512198-creating-custom-skills) — Skill development guide
 - [Claude Code Docs](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview) — CLI reference
 - [Anthropic Skills Repo](https://github.com/anthropics/skills) — Official example skills
+- [Tivrin Career & ATS Skills](https://github.com/Tivrin/tivrin-claude-cursor-skills) — MIT-licensed Claude Code skill and zero-auth MCP server for live direct-employer job search and stated-salary benchmarks
 
 ## License
 
