@@ -1,6 +1,6 @@
 # Corporate Skills Collection for Claude
 
-> **166 skills** organized across **14 categories**
+> **167 skills** organized across **14 categories**
 > Sources: Anthropic Official, Knowledge Work Plugins, Financial Services Plugins, Community Skills, Custom-Built
 
 ---
@@ -22,12 +22,13 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 |-------|--------|-------------|
 | skill-creator | Community | Guidance for creating effective Claude Skills |
 
-### 01 - Executive Leadership (12 skills)
+### 01 - Executive Leadership (13 skills)
 | Skill | Source | Description |
 |-------|--------|-------------|
 | strategic-planning | Custom | OKRs, SWOT, vision docs, strategic frameworks |
 | board-meeting-prep | Custom | Board decks, agendas, governance materials |
 | executive-communication | Custom | All-hands, investor updates, crisis comms |
+| fundraising-submission-review | Custom | Review investor application rules, conflicting metrics and duplicate outreach |
 | kpi-dashboard | Custom | Executive scorecards, metric tracking |
 | ma-due-diligence | Custom | M&A evaluation, integration planning |
 | competitive-analysis | Anthropic FSP | Competitive landscape analysis |
@@ -247,6 +248,6 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 |--------|-------|-----------|
 | Anthropic Financial Services Plugins | 51 | github.com/anthropics/financial-services-plugins |
 | Anthropic Knowledge Work Plugins | 41 | github.com/anthropics/knowledge-work-plugins |
-| Custom-Built Skills | 39 | Created specifically for this collection |
+| Custom-Built Skills | 40 | Created specifically for this collection |
 | Community / Open Source | 27 | Various — see individual skills for attribution |
 | Anthropic Official Skills | 8 | github.com/anthropics/skills |

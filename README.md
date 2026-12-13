@@ -8,7 +8,7 @@
   <a href="https://awesome.re">
     <img src="https://awesome.re/badge-flat2.svg" alt="Awesome" />
   </a>
-  <img src="https://img.shields.io/badge/Skills-166-blue?style=flat-square" alt="166 Skills"/>
+  <img src="https://img.shields.io/badge/Skills-167-blue?style=flat-square" alt="167 Skills"/>
   <img src="https://img.shields.io/badge/Roles-14-green?style=flat-square" alt="14 Categories"/>
   <img src="https://img.shields.io/badge/Claude-Code%20%7C%20Cowork%20%7C%20API-purple?style=flat-square" alt="Claude Platforms"/>
   <a href="https://makeapullrequest.com">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  166 production-ready skills across 14 categories &mdash; from executive strategy and investment banking to procurement and document processing.
+  167 production-ready skills across 14 categories &mdash; from executive strategy and investment banking to procurement and document processing.
   <br />
   Built for <a href="https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview">Claude Code</a>, <a href="https://claude.ai">Claude Cowork</a>, and any tool supporting the open <code>SKILL.md</code> format.
 </p>
@@ -103,6 +103,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 | [strategic-planning](01-executive-leadership/strategic-planning/) | Custom | OKRs, SWOT, vision docs, strategic frameworks |
 | [board-meeting-prep](01-executive-leadership/board-meeting-prep/) | Custom | Board decks, agendas, governance materials |
 | [executive-communication](01-executive-leadership/executive-communication/) | Custom | All-hands, investor updates, crisis comms |
+| [fundraising-submission-review](01-executive-leadership/fundraising-submission-review/) | Custom | Review investor application rules, conflicting metrics and duplicate outreach |
 | [kpi-dashboard](01-executive-leadership/kpi-dashboard/) | Custom | Executive scorecards, metric tracking |
 | [ma-due-diligence](01-executive-leadership/ma-due-diligence/) | Custom | M&A evaluation, integration planning |
 | [competitive-analysis](01-executive-leadership/competitive-analysis/) | Anthropic FSP | Competitive landscape analysis |
@@ -360,7 +361,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 ```
 awesome-claude-corporate-skills/
 ├── 00-meta/                          # Meta tools (skill creation)
-├── 01-executive-leadership/          # 12 skills
+├── 01-executive-leadership/          # 13 skills
 │   ├── strategic-planning/SKILL.md
 │   ├── board-meeting-prep/SKILL.md
 │   ├── deep-research/SKILL.md        # NEW
