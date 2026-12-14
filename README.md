@@ -354,6 +354,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 | [pdf](13-document-processing/pdf/) | Anthropic Skills | Extract text, tables, metadata, merge & annotate PDFs |
 | [pptx](13-document-processing/pptx/) | Anthropic Skills | Read, generate, and adjust slides, layouts, templates |
 | [xlsx](13-document-processing/xlsx/) | Anthropic Skills | Spreadsheet manipulation: formulas, charts, data transformations |
+| [readanydoc-document-parsing](13-document-processing/readanydoc-document-parsing/) | [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) | Read scans, photos and PDFs into Markdown, or extract fields as JSON with the page each value came from (open-source MCP server) |
 
 ## Folder Structure
 

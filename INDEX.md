@@ -238,6 +238,7 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | pdf | Anthropic Skills | Extract text, tables, metadata, merge & annotate PDFs |
 | pptx | Anthropic Skills | Read, generate, and adjust slides, layouts, templates |
 | xlsx | Anthropic Skills | Spreadsheet manipulation: formulas, charts, data transformations |
+| readanydoc-document-parsing | ReadAnyDoc | Read scans, photos and PDFs into Markdown, or extract fields as JSON with the page each value came from (open-source MCP server) |
 
 ---
 
