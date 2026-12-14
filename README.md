@@ -313,6 +313,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 | [data-exploration](10-data-analytics/data-exploration/) | Anthropic KWP | Exploratory data analysis |
 | [csv-data-summarizer](10-data-analytics/csv-data-summarizer/) | Community | Auto-analyze CSV files with insights & visualizations |
 | [postgres](10-data-analytics/postgres/) | Community | Safe read-only PostgreSQL queries with multi-connection support |
+| [source-cited-business-metrics](10-data-analytics/source-cited-business-metrics/) | Community | Ground every business figure in a connected source and its citation |
 
 ### 11 — Customer Success
 
