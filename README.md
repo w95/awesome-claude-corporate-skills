@@ -241,6 +241,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 | [compliance-tracking](06-legal-compliance/compliance-tracking/) | Anthropic KWP | Compliance monitoring |
 | [canned-responses](06-legal-compliance/canned-responses/) | Anthropic KWP | Standard legal responses |
 | [meeting-briefing](06-legal-compliance/meeting-briefing/) | Anthropic KWP | Legal meeting prep |
+| [mcpmails-physical](06-legal-compliance/mcpmails-physical/) | [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) | Physical USPS Certified Mail (+ Electronic Return Receipt), legal letters, postcards, checks & EDDM via MCP |
 
 ### 07 — Operations
 
