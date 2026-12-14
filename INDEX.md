@@ -1,6 +1,6 @@
 # Corporate Skills Collection for Claude
 
-> **166 skills** organized across **14 categories**
+> **167 skills** organized across **14 categories**
 > Sources: Anthropic Official, Knowledge Work Plugins, Financial Services Plugins, Community Skills, Custom-Built
 
 ---
@@ -97,11 +97,12 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | employee-engagement-survey | Custom | Survey design & analysis |
 | resume-generator | Community | Tailored resume creation |
 
-### 04 - Marketing (15 skills)
+### 04 - Marketing (16 skills)
 | Skill | Source | Description |
 |-------|--------|-------------|
 | campaign-planner | Custom | End-to-end campaign planning |
 | seo-content-optimizer | Custom | SEO optimization workflows |
+| [keyword-clustering](04-marketing/keyword-clustering/) | [Akii](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/skills/keyword-clustering/SKILL.md) | Groups SEO keywords by intent and maps pillar and cluster pages |
 | email-marketing | Custom | Email campaigns & sequences |
 | social-media-strategy | Custom | Multi-platform social strategy |
 | market-research | Custom | Market sizing, personas, trends |
