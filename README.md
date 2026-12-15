@@ -227,6 +227,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 | [call-prep-common-room](05-sales/call-prep-common-room/) | Common Room | Signal-based call prep |
 | [account-research-common-room](05-sales/account-research-common-room/) | Common Room | Account signals |
 | [lead-research-assistant](05-sales/lead-research-assistant/) | Community | Lead qualification |
+| [b2b-sales-proposal](05-sales/b2b-sales-proposal/) | DealPortrait (MIT) | Personalized B2B sales proposals, ROI cases & scope tiers |
 
 ### 06 — Legal & Compliance
 
