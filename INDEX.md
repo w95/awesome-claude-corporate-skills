@@ -1,6 +1,6 @@
 # Corporate Skills Collection for Claude
 
-> **166 skills** organized across **14 categories**
+> **167 skills** organized across **14 categories**
 > Sources: Anthropic Official, Knowledge Work Plugins, Financial Services Plugins, Community Skills, Custom-Built
 
 ---
@@ -97,11 +97,12 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | employee-engagement-survey | Custom | Survey design & analysis |
 | resume-generator | Community | Tailored resume creation |
 
-### 04 - Marketing (15 skills)
+### 04 - Marketing (16 skills)
 | Skill | Source | Description |
 |-------|--------|-------------|
 | campaign-planner | Custom | End-to-end campaign planning |
 | seo-content-optimizer | Custom | SEO optimization workflows |
+| technical-seo-audit | Community | Technical SEO and AI-search visibility audit workflow |
 | email-marketing | Custom | Email campaigns & sequences |
 | social-media-strategy | Custom | Multi-platform social strategy |
 | market-research | Custom | Market sizing, personas, trends |
