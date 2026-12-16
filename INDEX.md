@@ -97,7 +97,7 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | employee-engagement-survey | Custom | Survey design & analysis |
 | resume-generator | Community | Tailored resume creation |
 
-### 04 - Marketing (15 skills)
+### 04 - Marketing (16 skills)
 | Skill | Source | Description |
 |-------|--------|-------------|
 | campaign-planner | Custom | End-to-end campaign planning |
@@ -115,6 +115,7 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | twitter-algorithm-optimizer | Community | X/Twitter optimization |
 | canvas-design | Community | Beautiful visual art in PNG/PDF with design philosophy |
 | theme-factory | Community | Professional font & color themes for artifacts and reports |
+| kling-ai-video-campaigns | Official Kling AI | AI campaign videos, product hero clips & multi-shot storyboards |
 
 ### 05 - Sales (16 skills)
 | Skill | Source | Description |

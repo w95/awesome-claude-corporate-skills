@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  166 production-ready skills across 14 categories &mdash; from executive strategy and investment banking to procurement and document processing.
+  167 production-ready skills across 14 categories &mdash; from executive strategy and investment banking to procurement and document processing.
   <br />
   Built for <a href="https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview">Claude Code</a>, <a href="https://claude.ai">Claude Cowork</a>, and any tool supporting the open <code>SKILL.md</code> format.
 </p>
@@ -204,6 +204,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 | [twitter-algorithm-optimizer](04-marketing/twitter-algorithm-optimizer/) | Community | X/Twitter optimization |
 | [canvas-design](04-marketing/canvas-design/) | Community | Beautiful visual art in PNG/PDF with design philosophy |
 | [theme-factory](04-marketing/theme-factory/) | Community | Professional font & color themes for artifacts and reports |
+| [kling-ai-video-campaigns](04-marketing/kling-ai-video-campaigns/) | Official Kling AI | AI campaign videos, product hero clips & multi-shot storyboards |
 
 ### 05 — Sales
 
