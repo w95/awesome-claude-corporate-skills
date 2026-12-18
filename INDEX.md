@@ -1,6 +1,6 @@
 # Corporate Skills Collection for Claude
 
-> **166 skills** organized across **14 categories**
+> **167 skills** organized across **14 categories**
 > Sources: Anthropic Official, Knowledge Work Plugins, Financial Services Plugins, Community Skills, Custom-Built
 
 ---
@@ -221,7 +221,7 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | slack-messaging | Anthropic KWP | Slack communication |
 | slack-search | Anthropic KWP | Slack search |
 
-### 12 - Procurement & Supply Chain (6 skills)
+### 12 - Procurement & Supply Chain (7 skills)
 | Skill | Source | Description |
 |-------|--------|-------------|
 | rfp-builder | Custom | Request for Proposals |
@@ -230,6 +230,7 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | inventory-forecasting | Custom | Demand forecasting |
 | supplier-scorecard | Custom | Supplier performance |
 | vendor-management | Anthropic KWP | Vendor relationships |
+| parcel-cartonization-ppwr-audit | Community | Parcel 3D cartonization, 2027 DIM/AHS surcharge & EU PPWR Art. 24 compliance audit |
 
 ### 13 - Document Processing (4 skills)
 | Skill | Source | Description |
@@ -248,5 +249,5 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | Anthropic Financial Services Plugins | 51 | github.com/anthropics/financial-services-plugins |
 | Anthropic Knowledge Work Plugins | 41 | github.com/anthropics/knowledge-work-plugins |
 | Custom-Built Skills | 39 | Created specifically for this collection |
-| Community / Open Source | 27 | Various — see individual skills for attribution |
+| Community / Open Source | 28 | Various — see individual skills for attribution |
 | Anthropic Official Skills | 8 | github.com/anthropics/skills |
