@@ -8,7 +8,7 @@
   <a href="https://awesome.re">
     <img src="https://awesome.re/badge-flat2.svg" alt="Awesome" />
   </a>
-  <img src="https://img.shields.io/badge/Skills-166-blue?style=flat-square" alt="166 Skills"/>
+  <img src="https://img.shields.io/badge/Skills-167-blue?style=flat-square" alt="167 Skills"/>
   <img src="https://img.shields.io/badge/Roles-14-green?style=flat-square" alt="14 Categories"/>
   <img src="https://img.shields.io/badge/Claude-Code%20%7C%20Cowork%20%7C%20API-purple?style=flat-square" alt="Claude Platforms"/>
   <a href="https://makeapullrequest.com">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  166 production-ready skills across 14 categories &mdash; from executive strategy and investment banking to procurement and document processing.
+  167 production-ready skills across 14 categories &mdash; from executive strategy and investment banking to procurement and document processing.
   <br />
   Built for <a href="https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/overview">Claude Code</a>, <a href="https://claude.ai">Claude Cowork</a>, and any tool supporting the open <code>SKILL.md</code> format.
 </p>
@@ -343,6 +343,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 | [inventory-forecasting](12-procurement-supply-chain/inventory-forecasting/) | Custom | Demand forecasting |
 | [supplier-scorecard](12-procurement-supply-chain/supplier-scorecard/) | Custom | Supplier performance |
 | [vendor-management](12-procurement-supply-chain/vendor-management/) | Anthropic KWP | Vendor relationships |
+| [parcel-cartonization-ppwr-audit](12-procurement-supply-chain/parcel-cartonization-ppwr-audit/) | Community | Parcel 3D cartonization, 2027 DIM/AHS surcharge & EU PPWR Art. 24 compliance audit |
 
 ### 13 — Document Processing
 
@@ -391,7 +392,7 @@ awesome-claude-corporate-skills/
 │   ├── postgres/SKILL.md             # NEW
 │   └── ...
 ├── 11-customer-success/              # 10 skills
-├── 12-procurement-supply-chain/      # 6 skills
+├── 12-procurement-supply-chain/      # 7 skills
 ├── 13-document-processing/           # 4 skills — NEW CATEGORY
 │   ├── docx/SKILL.md
 │   ├── pdf/SKILL.md
