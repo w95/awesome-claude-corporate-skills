@@ -157,7 +157,6 @@ Each subfolder represents a corporate role. Inside each role folder, you'll find
 | process-optimization | Anthropic KWP | Process improvement |
 | resource-planning | Anthropic KWP | Resource allocation |
 | vendor-management | Anthropic KWP | Vendor relationships |
-| parcel-cartonization-ppwr-audit | Community | Parcel 3D cartonization, 2027 DIM/AHS surcharge & EU PPWR Art. 24 compliance audit |
 | memory-management | Anthropic KWP | Context management |
 | file-organizer | Community | File organization |
 | meeting-insights-analyzer | Community | Meeting analysis |
