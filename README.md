@@ -219,6 +219,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 | [create-an-asset](05-sales/create-an-asset/) | Anthropic KWP | Sales collateral creation |
 | [enrich-lead](05-sales/enrich-lead/) | Apollo | Lead enrichment |
 | [prospect-apollo](05-sales/prospect-apollo/) | Apollo | Prospecting via Apollo |
+| [prospect-traxy](05-sales/prospect-traxy/) | traxy | B2B ICP prospecting and outbound via traxy MCP |
 | [sequence-load](05-sales/sequence-load/) | Apollo | Outreach sequences |
 | [weekly-prep-brief](05-sales/weekly-prep-brief/) | Common Room | Weekly prep briefs |
 | [contact-research](05-sales/contact-research/) | Common Room | Contact intelligence |
