@@ -343,6 +343,7 @@ Open any `SKILL.md` and use the instructions directly as a system prompt or refe
 | [inventory-forecasting](12-procurement-supply-chain/inventory-forecasting/) | Custom | Demand forecasting |
 | [supplier-scorecard](12-procurement-supply-chain/supplier-scorecard/) | Custom | Supplier performance |
 | [vendor-management](12-procurement-supply-chain/vendor-management/) | Anthropic KWP | Vendor relationships |
+| [warerushai-commerce-ops](12-procurement-supply-chain/warerushai-commerce-ops/) | Custom | Multi-warehouse (<200ms) WMS, 60+ EU couriers & 0% GMV B2B wholesale ops via MCP |
 
 ### 13 — Document Processing
 
